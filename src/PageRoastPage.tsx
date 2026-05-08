@@ -1,6 +1,19 @@
 import { useState, useRef, useEffect } from 'react';
 import { useUser, SignInButton, useAuth, useClerk } from '@clerk/clerk-react';
-import { CrossPromo, track } from './kit.js';
+import { CrossPromo, track } from '@bilkobibitkov/host-kit';
+
+const CROSS_PROMO_ITEMS = [
+  {
+    name: 'HeadlineGrader',
+    href: 'https://bilko.run/products/headline-grader',
+    hook: 'Page roasted? Now grade the headline driving people to it.',
+  },
+  {
+    name: 'AdScorer',
+    href: 'https://bilko.run/products/ad-scorer',
+    hook: 'The page can convert, but the ad has to land first. Score it.',
+  },
+];
 
 // Same-origin once deployed at bilko.run/projects/page-roast/. Override with VITE_API_URL for local dev.
 const API = (import.meta.env.VITE_API_URL as string | undefined) || 'https://bilko.run/api';
@@ -1118,7 +1131,7 @@ export function PageRoastPage() {
             )}
           </div>
 
-          <CrossPromo />
+          <CrossPromo items={CROSS_PROMO_ITEMS} />
         </div>
       )}
 
