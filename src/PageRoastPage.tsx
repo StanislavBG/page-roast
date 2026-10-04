@@ -1,6 +1,6 @@
 import { useState, useRef, useEffect } from 'react';
 import { useUser, SignInButton, useAuth, useClerk } from '@clerk/clerk-react';
-import { CrossPromo, track } from '@bilkobibitkov/host-kit';
+import { CrossPromo, track } from 'host-kit';
 
 const CROSS_PROMO_ITEMS = [
   {
