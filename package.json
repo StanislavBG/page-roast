@@ -23,7 +23,7 @@
   },
   "engines": { "node": ">=18.0.0" },
   "dependencies": {
-    "@bilkobibitkov/ai-tool-kit": "link:../AI-Tool-Kit",
+    "@bilkobibitkov/ai-tool-kit": "^0.1.0",
     "picocolors": "^1.1.0"
   },
   "devDependencies": {
